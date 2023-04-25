@@ -1,6 +1,6 @@
 # 1 NFT跨链介绍
 AntChain Bridge跨链方案支持NFT 在异构链上的跨链，可有效提升资产的流动性。通用的异构链NFT跨链方案大致设计如下图所示：
-![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/tb_arch.jpeg)
+![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/tb_archi_small.jpg)
 
 - NFT跨链方案中，`业务资产合约`为遵循ERC1155标准的NFT资产合约，`锚定资产合约`基本遵循ERC1155标准，但根据业务需求对ERC1155标准做了一定的修改及裁剪；
 - NFT跨链的本质是通过跨链将A链上的资产映射到B链上，业务资产合约负责发起资产映射的跨链请求，锚定资产合约负责接收请求进行相应的资产映射（铸造或解锁）。
