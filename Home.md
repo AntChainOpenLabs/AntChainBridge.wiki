@@ -3,11 +3,11 @@
   <h1 align="center">Welcome to AntChain Bridge Wiki</h1>
 </div>
 
-# 引言
+## 引言
 
 欢迎访问AntChain Bridge的Wiki站点，我们致力于打造通用的异构链跨链协议，为Web3世界打造可信通信的基础设施。
 
-# 目录
+## 目录
 
 - [AntChain Bridge跨链：介绍](https://github.com/AntChainOpenLab/AntChainBridgePluginSDK/wiki/AntChain-Bridge%E8%B7%A8%E9%93%BE%EF%BC%9A%E4%BB%8B%E7%BB%8D)
 
