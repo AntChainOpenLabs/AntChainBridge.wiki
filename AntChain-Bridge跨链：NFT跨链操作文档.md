@@ -31,7 +31,9 @@ NFT跨链流程中主要涉及业务资产合约、锚定资产合约、TokenbBr
 | function | safeBatchTransferFrom |向多个地址转移多个资产|
 | function | setApprovalForAll ||
 | function | supportsInterface ||
+
 _上述事件及方法中，除_`_mintBatchByTB_`_方法外均为ERC1155标准定义的事件或方法_
+
 ### 锚定资产合约与业务资产合约的区别
 接口：业务资产合约与锚定资产合约的接口基本相同，主要区别在于锚定资产合约新增了一个为了适配TB合约的`mintBatchByTB`接口
 部署位置：业务资产合约部署在资产原生的来源链上，锚定资产合约部署在资产锚定的目的链上。希望把来源链上的资产跨到哪条链，就需要在目的链上部署相应的锚定资产合约
@@ -74,7 +76,9 @@ TB合约具体提供事件、变量及方法如下：
 | function | setContractOperator ||
 | function | batchUnlock ||
 | function | supportsInterface ||
+
 下面将对TB合约中核心的事件、变量及方法给出详细介绍。
+
 ### 核心事件
 #### CrossChain
 TB合约成功发起跨链请求后会抛出`CrossChain`的跨链事件，该事件记录了跨链双方信息及跨链资产信息，事件定义如下：
@@ -200,7 +204,7 @@ TB合约在收到业务资产合约的跨链请求（`onERC1155Received`）时�
 - 功能：用于接收SDP合约发送的跨链请求，进行相应的资产解锁或铸造，并构造跨链回执回复给SDP合约
 
 该接口一般由SDP合约直接调用，工作流程大致如下：
-![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/recvUnorderedMessage.jpeg)
+![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/recvUnorderedMessage.jpg)
 
 #### setDomainTokenBridgeAddress
 
@@ -266,7 +270,7 @@ TB合约在收到业务资产合约的跨链请求（`onERC1155Received`）时�
    - 注意accountB需要转换为byte32格式，如果是以太坊合约地址（20字节）需要在地址的前12个字节补零，从而保证第二个字段均为byte32格式
 
 在进行该步骤时，合约内部的具体调用关系如图所示：
-![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/step_seven.jpeg)
+![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/step_seven.jpg)
 
 ## 第八步：执行B链到A链的NFT资产转移
 当前跨链NFT资产为B链上的锚定资产，调用B链上锚定资产合约的`safeTransferFrom`接口，发起NFT跨链资产转移请求，具体调用参数可如下：
@@ -279,4 +283,4 @@ TB合约在收到业务资产合约的跨链请求（`onERC1155Received`）时�
    - 注意accountA需要转换为byte32格式，如果是以太坊合约地址（20字节）需要在地址的前12个字节补零，从而保证第二个字段均为byte32格式
 
 在进行该步骤时，合约内部的具体调用关系如图所示：
-![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/step_eight.jpeg)
+![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/step_eight.jpg)
