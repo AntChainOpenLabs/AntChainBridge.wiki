@@ -17,7 +17,9 @@
 
 - [AntChain Bridge跨链：插件服务](https://github.com/AntChainOpenLab/AntChainBridgePluginSDK/wiki/4.-AntChain-Bridge%E8%B7%A8%E9%93%BE%EF%BC%9A%E6%8F%92%E4%BB%B6%E6%9C%8D%E5%8A%A1)
 
-- [AntChain Bridge跨链：如何实现跨链](https://github.com/AntChainOpenLabs/AntChainBridgePluginSDK/wiki/5.-AntChain-Bridge%E8%B7%A8%E9%93%BE%EF%BC%9A%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E8%B7%A8%E9%93%BE)
+- [AntChain Bridge跨链：如何基于星火链网BCDNS实现跨链](https://github.com/AntChainOpenLabs/AntChainBridgePluginSDK/wiki/5.-AntChain-Bridge%E8%B7%A8%E9%93%BE%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9F%BA%E4%BA%8E%E6%98%9F%E7%81%AB%E9%93%BE%E7%BD%91BCDNS%E5%AE%9E%E7%8E%B0%E8%B7%A8%E9%93%BE)
+
+- [AntChain Bridge跨链：如何基于Embedded BCDNS实现跨链](https://github.com/AntChainOpenLabs/AntChainBridgePluginSDK/wiki/6.-AntChain-Bridge%E8%B7%A8%E9%93%BE%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9F%BA%E4%BA%8EEmbedded-BCDNS%E5%AE%9E%E7%8E%B0%E8%B7%A8%E9%93%BE)
 
 - [AntChain Bridge跨链：NFT跨链操作文档](https://github.com/AntChainOpenLab/AntChainBridgePluginSDK/wiki/6.-AntChain-Bridge%E8%B7%A8%E9%93%BE%EF%BC%9ANFT%E8%B7%A8%E9%93%BE%E6%93%8D%E4%BD%9C%E6%96%87%E6%A1%A3)
 
