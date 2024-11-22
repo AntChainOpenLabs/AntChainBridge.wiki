@@ -1,6 +1,9 @@
 # 1 NFT跨链介绍
 AntChain Bridge跨链方案支持NFT 在异构链上的跨链，可有效提升资产的流动性。通用的异构链NFT跨链方案大致设计如下图所示：
+
 ![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/tb_archi_small.jpg)
+
+
 
 - NFT跨链方案中，`业务资产合约`为遵循ERC1155标准的NFT资产合约，`锚定资产合约`基本遵循ERC1155标准，但根据业务需求对ERC1155标准做了一定的修改及裁剪；
 - NFT跨链的本质是通过跨链将A链上的资产映射到B链上，业务资产合约负责发起资产映射的跨链请求，锚定资产合约负责接收请求进行相应的资产映射（铸造或解锁）。
@@ -182,7 +185,9 @@ TB合约在收到业务资产合约的跨链请求（`onERC1155Received`）时�
 - 功能：用于接收资产合约的跨链请求，进行相应的资产锁定，并构造跨链消息发送给SDP合约
 
 该接口一般由资产合约调用，当资产合约发起的资产转移请求为跨链请求时，会将资产接收地址设置为TB合约地址，资产合约发现接收地址为合约时会触发onERC1155Received方法的调用，工作流程大致如下：
+
 ![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/lock.jpeg)
+
 上述流程中第7步中的`sendUnorderedMessage`方法具体参数如下：
 
 - dest_domain：string 目的链域名
@@ -204,6 +209,7 @@ TB合约在收到业务资产合约的跨链请求（`onERC1155Received`）时�
 - 功能：用于接收SDP合约发送的跨链请求，进行相应的资产解锁或铸造，并构造跨链回执回复给SDP合约
 
 该接口一般由SDP合约直接调用，工作流程大致如下：
+
 ![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/recvUnorderedMessage.jpg)
 
 #### setDomainTokenBridgeAddress
@@ -270,6 +276,7 @@ TB合约在收到业务资产合约的跨链请求（`onERC1155Received`）时�
    - 注意accountB需要转换为byte32格式，如果是以太坊合约地址（20字节）需要在地址的前12个字节补零，从而保证第二个字段均为byte32格式
 
 在进行该步骤时，合约内部的具体调用关系如图所示：
+
 ![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/step_seven.jpg)
 
 ## 第八步：执行B链到A链的NFT资产转移
@@ -283,4 +290,5 @@ TB合约在收到业务资产合约的跨链请求（`onERC1155Received`）时�
    - 注意accountA需要转换为byte32格式，如果是以太坊合约地址（20字节）需要在地址的前12个字节补零，从而保证第二个字段均为byte32格式
 
 在进行该步骤时，合约内部的具体调用关系如图所示：
+
 ![](https://antchainbridge.oss-cn-shanghai.aliyuncs.com/antchainbridge/document/picture/wiki/nft/step_eight.jpg)
