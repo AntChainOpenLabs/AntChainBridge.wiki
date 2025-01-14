@@ -31,8 +31,8 @@
 
   这里需要分别下载JDK8和JDK21，建议使用[sdkman](https://sdkman.io/)进行下载和管理。
 
-  > [!IMPORTANT]  
-  > 除此之外，Ethereum2.0插件和CommitteePTC均使用Java21开发，组件PluginServer、CommitteePTC Node和SupervisorCLI需要使用JDK21运行，建议使用[sdkman](https://sdkman.io/)进行JDK下载和管理，或者自行下载JDK8和JDK21备用，未来我们会逐步转移到Java21技术栈开发🫰。
+> [!IMPORTANT]  
+> 除此之外，Ethereum2.0插件和CommitteePTC均使用Java21开发，组件PluginServer、CommitteePTC Node和SupervisorCLI需要使用JDK21运行，建议使用[sdkman](https://sdkman.io/)进行JDK下载和管理，或者自行下载JDK8和JDK21备用，未来我们会逐步转移到Java21技术栈开发🫰。
 
 - 代码
 
