@@ -85,7 +85,7 @@ relayer:
       private_key_path: file: cc_certs/private_key.pem
 ```
 
-之后按照【启动Embedded BCDNS】小节配置内置BCDNS功能，别忘记为BCDNS功能在relayer数据库中创建表，SQL脚本在[此](https://github.com/AntChainOpenLabs/AntChainBridgePluginSDK/tree/main/bcdns-services/embedded-bcdns/embedded-bcdns-state-jdbc-spring-boot-starter/src/main/resources/ddl/mysql/ddl.sql)。
+之后按照【启动Embedded BCDNS】小节配置内置BCDNS功能，别忘记为BCDNS功能在relayer数据库中创建表，SQL脚本在[此](https://github.com/AntChainOpenLabs/AntChainBridge/blob/main/acb-sdk/bcdns-services/embedded-bcdns/embedded-bcdns-state-jdbc-spring-boot-starter/src/main/resources/ddl/mysql/ddl.sql)。
 
 随后按照【运行】的步骤启动Relayer。
 
