@@ -433,10 +433,10 @@ JT/qn36in7+iU6SsNEz0rsJpmEvVRT6adNVY7zS/ni35JwWf/zi60DKnQ7xaCA==
 
 准备完毕后，保存到文件，比如bcdns.json备用。
 
-在Supervisor CLI运行，启动BIF BCDNS客户端。
+在Supervisor CLI运行，启动EMBEDDED BCDNS客户端。
 
 ```
-start-bcdns-client --bcdnsType BIF --bcdnsClientConfigPath ./bcdns.json
+start-bcdns-client --bcdnsType EMBEDDED --bcdnsClientConfigPath ./bcdns.json
 ```
 
 后续步骤按照README执行即可。
