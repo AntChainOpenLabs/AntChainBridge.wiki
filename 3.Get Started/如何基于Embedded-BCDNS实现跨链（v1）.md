@@ -72,7 +72,7 @@ docker run -itd --name redis-test -p 6379:6379 redis --requirepass 'YOUR_PWD' --
 
 - **启动Relayer**
 
-首先，可以按照Relayer的[README](https://github.com/AntChainOpenLabs/AntChainBridgeRelayer/blob/main/README.md#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)的**快速开始**完成【编译】、【配置】、【跨链身份】，执行`generate-relayer-account `之后先不用申请Relayer跨链证书，先完成下面的配置工作。
+首先，可以按照Relayer的[README](https://github.com/AntChainOpenLabs/AntChainBridge/blob/main/acb-relayer/README.md#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)的**快速开始**完成【编译】、【配置】、【跨链身份】，执行`generate-relayer-account `之后先不用申请Relayer跨链证书，先完成下面的配置工作。
 
 在Relayer的安装目录，找到`config/application.yml`，将下面配置`relayer.network.node.crosschain_cert_path`注释掉，也就是先不配置Relayer跨链证书，不要忘记将`generate-relayer-account `的私钥文件路径填入配置`relayer.network.node.private_key_path`。
 
