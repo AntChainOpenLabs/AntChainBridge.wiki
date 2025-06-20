@@ -447,7 +447,7 @@ relayer:> add-cross-chain-msg-acl --grantDomain testdomain1 --grantIdentity 0x32
 
 - receiver：接收合约的地址，这里为bytes32，因为在跨链中，所有账户地址都需要表达为32Bytes，像以太坊地址，这里是前缀加12Bytes的0x00，拓展到32Bytes，比如`0x0000000000000000000000006f0E88921360dD375CA309d6e96B44C81FB25979`，这里替换成自己的接收合约地址（后缀20Bytes）。
 
-- domain：接收域名，这里是`eth02.local.bif`。
+- domain：接收域名，这里是`testdomain2`。
 
 - _msg：发送的消息，这里是bytes类型，需要填入Hex格式，比如下面一个hex，解出来是：`I'm sending a 🦊 to a 🐶 by antchain bridge.`
 
